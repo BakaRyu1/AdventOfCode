@@ -81,7 +81,7 @@ internal class Day19 : DayRunner<Day19.Data>
 
     public override void InitSettings(ref RunSettings settings)
     {
-        settings.File1 ??= FileReference.Resource(typeof(Day19), settings.Example ? "day19-example.txt" : "day19-input.txt");
+        settings.File1 ??= FileReference.Resource(typeof(Day19), settings.Example ? "day19-example1.txt" : "day19-input.txt");
         settings.File2 ??= (settings.Example ? FileReference.Resource(typeof(Day19), "day19-example2.txt") : null);
     }
 

@@ -65,7 +65,7 @@ internal class Day02 : DayRunner<Day02.BoxDimensions[]>
 
     public override void InitSettings(ref RunSettings settings)
     {
-        settings.File1 ??= FileReference.Resource(typeof(Day02), settings.Example ? "day02-example.txt" : "day02-input.txt");
+        settings.File1 ??= FileReference.Resource(typeof(Day02), settings.Example ? "day02-example1.txt" : "day02-input.txt");
         settings.File2 ??= (settings.Example ? FileReference.Resource(typeof(Day02), "day02-example2.txt") : null);
     }
 }

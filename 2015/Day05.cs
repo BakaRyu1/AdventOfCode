@@ -49,6 +49,12 @@ internal class Day05 : DayRunner<string[]>
         Console.WriteLine($"There are {count} nicer strings.");
     }
 
+    public override void InitSettings(ref RunSettings settings)
+    {
+        settings.File1 ??= FileReference.Resource(typeof(Day05), settings.Example ? "day05-example1.txt" : "day05-input.txt");
+        settings.File2 ??= (settings.Example ? FileReference.Resource(typeof(Day05), "day05-example2.txt") : null);
+    }
+
     private static readonly HashSet<char> VOWELS = ['a', 'e', 'i', 'o', 'u'];
     private static readonly HashSet<(char, char)> BAD_STRINGS = [('a', 'b'), ('c', 'd'), ('p', 'q'), ('x', 'y')];
 
