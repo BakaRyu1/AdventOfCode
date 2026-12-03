@@ -9,7 +9,7 @@ internal class Day18 : DayRunner<Array2D<bool>>
         var rows = new List<bool[]>();
         foreach (var line in lines)
         {
-            rows.Add(line.Select(ch =>
+            rows.Add([.. line.Select(ch =>
             {
                 return ch switch
                 {
@@ -17,7 +17,7 @@ internal class Day18 : DayRunner<Array2D<bool>>
                     '.' => false,
                     _ => throw new InvalidOperationException("Invalid character found: " + ch)
                 };
-            }).ToArray());
+            })]);
         }
         return Array2D<bool>.From(rows);
     }
